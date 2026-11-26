@@ -1,0 +1,208 @@
+%-------------------------
+% Resume in Latex
+%------------------------
+
+\documentclass[letterpaper,10pt]{article}
+
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+\input{glyphtounicode}
+
+\pagestyle{fancy}
+\fancyhf{}
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+% Tightened margins for one-page fit
+\addtolength{\oddsidemargin}{-0.6in}
+\addtolength{\evensidemargin}{-0.6in}
+\addtolength{\textwidth}{1.2in}
+\addtolength{\topmargin}{-.7in}
+\addtolength{\textheight}{1.4in}
+
+\urlstyle{same}
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+% Section formatting
+\titleformat{\section}{
+  \vspace{-8pt}\scshape\raggedright\large
+}{}{0em}{}[\color{black}\titlerule \vspace{-6pt}]
+
+\pdfgentounicode=1
+
+%-------------------------
+% Custom commands
+\newcommand{\resumeItem}[1]{
+  \item\small{{#1 \vspace{-2pt}}}
+}
+
+\newcommand{\resumeSubheading}[4]{
+  \vspace{-2pt}\item
+    \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & #2 \\
+      \textit{\small#3} & \textit{\small #4} \\
+    \end{tabular*}\vspace{-6pt}
+}
+
+\newcommand{\resumeProjectHeading}[1]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l}
+      \small#1 \\
+    \end{tabular*}\vspace{-6pt}
+}
+
+\newcommand{\resumeSubItem}[1]{\resumeItem{#1}\vspace{-4pt}}
+\renewcommand\labelitemii{$\vcenter{\hbox{\tiny$\bullet$}}$}
+
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.15in, label={}]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-4pt}}
+
+%-------------------------------------------
+\begin{document}
+
+%----------HEADING----------
+\begin{center}
+    \textbf{\Huge \scshape Samarth Patki} \\ \vspace{5pt}
+    \small\textit{Full-Stack Developer (MERN/PERN) $|$ Next.js \& TypeScript $|$ AI/RAG Integration} \\ \vspace{4pt}
+    \small +91-90114-63690 $|$
+    \href{mailto:patkisamarth@gmail.com}{\underline{patkisamarth@gmail.com}} $|$
+    \href{https://www.samarthpatki.com}{\underline{samarthpatki.com}} $|$
+    \href{https://linkedin.com/in/samarthpatki}{\underline{linkedin.com/in/samarthpatki}} $|$
+    \href{https://github.com/Samarthpatki}{\underline{github.com/Samarthpatki}} 
+\end{center}
+
+%-----------SUMMARY-----------
+\section{Summary}
+\begin{itemize}[leftmargin=0.15in, label={}]
+  \vspace{3pt}
+  \small{\item{
+    Full-Stack Developer with \textbf{2+ years of professional and independent experience} building scalable
+    web platforms on \textbf{MERN/PERN \& Next.js}, with deep fluency integrating \textbf{production-grade AI/RAG
+    systems} -- multi-agent workflows, semantic search, and LLM-powered features -- directly into full-stack
+    products. Successfully delivered \textbf{20+ projects}. Shipped AI-augmented SaaS features that reduced
+    response latency by \textbf{35\%} \& inference costs by \textbf{25\%}. \textbf{University Topper (BCA, 9.86
+    CGPA, Rank 1)} with strong foundations in system design.
+  }}
+\end{itemize}
+
+%-----------EXPERIENCE-----------
+\section{Experience}
+  \resumeSubHeadingListStart
+      \vspace{3pt}
+
+    \resumeSubheading
+      {Software Engineer -- AI, Full-Stack \& Mobile}{Apr 2025 -- Jun 2026}
+      {Qualwebs Pvt. Ltd. }{Indore, India}
+      \resumeItemListStart
+        \vspace{3pt}
+
+        \resumeItem{Architected and built full-stack SaaS features end-to-end using the \textbf{MERN/PERN} stack, \textbf{Elasticsearch} semantic search, and \textbf{OnlyOffice} integration for real-time in-chat document editing.}
+        \resumeItem{Integrated production-grade AI/RAG systems (LangChain, LangGraph, Haystack) directly into the platform -- multi-agent workflows, tool-calling agents, PII redaction, and LangSmith-based evaluation -- cutting response latency by\textbf{~35\%} and inference costs by\textbf{~25\%} through optimized agent orchestration and LLM gateway routing; also delivered companion Flutter/Android apps with iOS provisioning \& Play Store deployment.}
+        \resumeItem{Note: Took a structured 7-month break (Aug 2025 – Feb 2026) to undergo intensive preparation for the GATE exam.}
+
+      \resumeItemListEnd
+      \vspace{3pt}
+
+    \resumeSubheading
+      {Independent Developer \& Freelance Engineer}{Aug 2024 -- Mar 2025}
+      {Self-directed}{Solapur, India}
+      \resumeItemListStart
+        \resumeItem{Delivered freelance full-stack and mobile client projects end-to-end, owning both backend services and client applications; independently built \textbf{FinSense} (AI finance coach), \textbf{AgroWorld} (smart farming platform), and \textbf{StoryLoomTV} (AI story game)}
+        \resumeItem{Deepened expertise in full-stack system design, AI/ML engineering, and agentic systems through structured coursework and hands-on production-grade implementations.}
+      \resumeItemListEnd
+      \vspace{3pt}
+
+    \resumeSubheading
+      {Android Developer}{Jul 2022 -- Aug 2023}
+      {Appristine Pvt. Ltd.}{Solapur, India}
+      \resumeItemListStart
+        \vspace{1pt}
+
+        \resumeItem{Built and delivered 10+ production mobile apps (Flutter, Android/Kotlin) with REST APIs, owning full delivery lifecycle and API planning/testing across multiple client projects.}
+        \resumeItem{Progressed to direct client communication within 2 months; conducted technical interviews for developer hiring.}
+      \resumeItemListEnd
+
+  \resumeSubHeadingListEnd
+
+%-----------PROJECTS-----------
+\section{Projects \hfill \normalfont\small\textit{View more at \href{https://www.samarthpatki.com}{samarthpatki.com}}}
+    \resumeSubHeadingListStart
+    
+      \resumeProjectHeading
+        {\textbf{ReportsVault -- Legal AI Document Platform} $\vert$ \small\textit{PERN, LangChain, LangGraph, LangSmith, RAG, Elasticsearch}}
+        \resumeItemListStart
+          \resumeItem{Production-grade legal AI platform: multi-agent LangGraph workflows, RAG pipeline with citation enforcement, PII redaction, LangSmith-based evaluation \& tracing, LLM gateway fallback routing, Elasticsearch semantic search, and OnlyOffice live document editing via chat -- cutting response latency\textbf{~35\%} and inference cost\textbf{~25\%}.}
+        \resumeItemListEnd
+
+      \resumeProjectHeading
+        {\textbf{AI Resume Reviewer} $\vert$ \small\textit{Next.js, TypeScript, Node.js, MongoDB, Vector DB, RAG}}
+        \resumeItemListStart
+          \resumeItem{Full-stack resume analysis platform pairing a Next.js/TypeScript frontend with a Node.js backend and MongoDB; RAG pipeline over a vector database powers structured candidate scoring and AI-generated, section-by-section feedback.}
+        \resumeItemListEnd
+
+    \resumeSubHeadingListEnd
+
+%-----------TECHNICAL SKILLS-----------
+\section{Skills}
+\begin{itemize}[leftmargin=0.15in, label={}]
+
+\small{\item{
+  \vspace{3pt}
+
+\normalsize\textbf{Frontend}
+\small{: React, Next.js, TypeScript, JavaScript, Tailwind CSS, Sass, Redux, HTML5, CSS3, REST APIs, WebSockets} \
+
+\normalsize\textbf{Backend \& DB}
+\small{: Node.js, Express.js, PostgreSQL, MongoDB, MySQL, MERN \& PERN Stack, AWS (Basic), Python, Docker, Git, CI/CD} \
+
+\normalsize\textbf{Tools}
+\small{: Postman, Figma, System Design, Unit Testing, Performance Optimization, Agile Development} \
+
+\normalsize\textbf{AI \& LLM}
+\vspace{-0.5em}
+
+\small
+\begin{itemize}[leftmargin=0.45cm]
+\item \textbf{Frameworks \& Orchestration:} LangChain, LangGraph, Haystack, MCP, Tool Calling, Multi-Agent Systems, Agentic AI, Human-in-the-Loop (HITL), Workflow Automation, Hybrid Architecture.
+
+\item \textbf{RAG \& Search:} Retrieval-Augmented Generation (RAG), Vectorless RAG (PageIndex), Elasticsearch, ChromaDB, Weaviate, Embeddings, Semantic Search, Hybrid Search, Query Transformation, Reranking, Hybrid Retrieval.
+
+\item \textbf{LLMOps \& Evaluation:} LangSmith, LLM Evaluation, Guardrails, PII Redaction, Observability, Monitoring, Prompt Testing, Cost Optimization, Structured Outputs, Semantic Chunking.
+
+\end{itemize}
+
+}}
+\end{itemize}
+
+
+
+%-----------EDUCATION-----------
+\section{Education}
+  \resumeSubHeadingListStart
+    \vspace{3pt}
+
+    \resumeSubheading
+      {Yashwantrao Chavan Maharashtra Open University}{Maharashtra, India}
+      {Master of Computer Applications (MCA) $-$ CGPA: 7.82}{2022 -- 2024}
+    \resumeSubheading
+      {Punyashlok Ahilyadevi Holkar Solapur University}{Solapur, India}
+      {Bachelor of Computer Applications (BCA) $-$ \textbf{CGPA: 9.86 $|$ University Topper (1st Rank)}}{2019 -- 2022}
+  \resumeSubHeadingListEnd
+
+
+%-------------------------------------------
+\end{document}

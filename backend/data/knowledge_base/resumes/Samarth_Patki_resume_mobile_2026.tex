@@ -1,0 +1,213 @@
+%-------------------------
+% Resume in Latex
+%------------------------
+
+\documentclass[letterpaper,10pt]{article}
+
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+\input{glyphtounicode}
+
+\pagestyle{fancy}
+\fancyhf{}
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+% Tightened margins for one-page fit
+\addtolength{\oddsidemargin}{-0.6in}
+\addtolength{\evensidemargin}{-0.6in}
+\addtolength{\textwidth}{1.2in}
+\addtolength{\topmargin}{-.7in}
+\addtolength{\textheight}{1.4in}
+
+\urlstyle{same}
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+% Section formatting
+\titleformat{\section}{
+  \vspace{-8pt}\scshape\raggedright\large
+}{}{0em}{}[\color{black}\titlerule \vspace{-6pt}]
+
+\pdfgentounicode=1
+
+%-------------------------
+% Custom commands
+\newcommand{\resumeItem}[1]{
+  \item\small{{#1 \vspace{-2pt}}}
+}
+
+\newcommand{\resumeSubheading}[4]{
+  \vspace{-2pt}\item
+    \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & #2 \\
+      \textit{\small#3} & \textit{\small #4} \\
+    \end{tabular*}\vspace{-6pt}
+}
+
+\newcommand{\resumeProjectHeading}[1]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l}
+      \small#1 \\
+    \end{tabular*}\vspace{-6pt}
+}
+
+\newcommand{\resumeSubItem}[1]{\resumeItem{#1}\vspace{-4pt}}
+\renewcommand\labelitemii{$\vcenter{\hbox{\tiny$\bullet$}}$}
+
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.15in, label={}]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-4pt}}
+
+%-------------------------------------------
+\begin{document}
+
+%----------HEADING----------
+\begin{center}
+    \textbf{\Huge \scshape Samarth Patki} \\ \vspace{5pt}
+    \small\textit{Mobile App Developer $|$ Flutter $|$ Android  $|$ Cross-Platform} \\ \vspace{4pt}
+    \small +91-90114-63690 $|$
+    \href{mailto:patkisamarth@gmail.com}{\underline{patkisamarth@gmail.com}} $|$
+    \href{https://www.samarthpatki.com}{\underline{samarthpatki.com}} $|$
+    \href{https://linkedin.com/in/samarthpatki}{\underline{linkedin.com/in/samarthpatki}} $|$
+    \href{https://github.com/Samarthpatki}{\underline{github.com/Samarthpatki}} 
+\end{center}
+
+%-----------SUMMARY-----------
+\section{Summary}
+\begin{itemize}[leftmargin=0.15in, label={}]
+  \vspace{3pt}
+  \small{\item{
+    Mobile Engineer with \textbf{2+ years of professional and independent experience} shipping production Flutter
+    \& native Android apps across \textbf{20+ projects}, with deep fluency embedding \textbf{on-device and cloud AI}
+    -- LLM chat, voice, OCR, computer vision -- into mobile UX via \textbf{Gemini, LangChain \& RAG}. Shipped
+    real-time MQTT, iOS LiveActivity, and end-to-end Play Store/App Store deployments, cutting AI latency by
+    \textbf{35\%} \& inference cost by \textbf{25\%}. \textbf{University Topper (BCA, 9.86 CGPA, Rank 1)}.
+  }}
+\end{itemize}
+
+%-----------EXPERIENCE-----------
+\section{Experience}
+  \resumeSubHeadingListStart
+      \vspace{3pt}
+
+    \resumeSubheading
+      {Software Engineer -- AI \& Mobile}{Apr 2025 -- Jun 2026}
+      {Qualwebs Pvt. Ltd. }{Indore, India}
+      \resumeItemListStart
+        \vspace{3pt}
+
+        \resumeItem{Delivered Flutter \& native Android applications end-to-end -- including iOS provisioning \& Play Store deployment -- embedding production AI features directly into mobile UX via LangChain, LangGraph \& Haystack: multi-agent workflows, RAG pipelines, tool-calling agents, and PII redaction.}
+        \resumeItem{Optimized agent orchestration \& LLM gateway routing with LangSmith-based evaluation, cutting in-app AI response latency by\textbf{~35\%} and inference costs by\textbf{~25\%}; supported the same AI-powered mobile platform with full-stack services (MERN/PERN, Elasticsearch semantic search, OnlyOffice in-chat document editing).}
+        \resumeItem{Note: Took a structured 7-month break (Aug 2025 – Feb 2026) to undergo intensive preparation for the GATE exam.}
+
+      \resumeItemListEnd
+      \vspace{3pt}
+
+    \resumeSubheading
+      {Independent Developer \& Freelance Mobile Engineer}{Aug 2024 -- Mar 2025}
+      {Self-directed}{Solapur, India}
+      \resumeItemListStart
+        \resumeItem{Delivered freelance Android/Flutter client projects end-to-end, embedding AI features into mobile experiences; independently built \textbf{FinSense} (AI finance coach), \textbf{AgroWorld} (smart farming platform), and \textbf{StoryLoomTV} (AI voice story game).}
+        \resumeItem{Deepened expertise in on-device \& cloud AI integration for mobile (LLM agents, RAG, voice) through structured coursework and hands-on production-grade implementations.}
+      \resumeItemListEnd
+      \vspace{3pt}
+
+    \resumeSubheading
+      {Android Developer}{Jul 2022 -- Aug 2023}
+      {Appristine Pvt. Ltd.}{Solapur, India}
+      \resumeItemListStart
+        \vspace{1pt}
+
+        \resumeItem{Built and delivered 10+ production mobile apps (Flutter, Android/Kotlin) with REST APIs and Play Store deployment, owning full delivery lifecycle across multiple client projects.}
+        \resumeItem{Progressed to direct client communication within 2 months; conducted technical interviews for mobile developer hiring and led API planning/testing.}
+      \resumeItemListEnd
+
+  \resumeSubHeadingListEnd
+
+%-----------PROJECTS-----------
+\section{Projects \hfill \normalfont\small\textit{View more at \href{https://www.samarthpatki.com}{samarthpatki.com}}}
+    \resumeSubHeadingListStart
+    
+      \resumeProjectHeading
+        {\textbf{WashAgents -- AI-Powered IoT Carwash Platform} $\vert$ \small\textit{Flutter, LLM Agents, MQTT, Firebase, GetX}}
+        \resumeItemListStart
+          \resumeItem{Cross-platform Flutter app with an LLM-driven agent for service analytics \& smart scheduling, cutting manual scheduling effort by\textbf{~40\%}; real-time MQTT streamed live wash-status to iOS LiveActivity \& Android notifications.}
+        \resumeItemListEnd
+
+      \resumeProjectHeading
+        {\textbf{FinSense -- AI Finance Coach} $\vert$ \small\textit{Android-Native, Kotlin, Jetpack Compose, Firebase, AI/RAG, Room DB, MVVM}}
+        \resumeItemListStart
+          \resumeItem{Native Android app using on-device RAG over transaction history to turn raw spending into conversational financial insights; offline-first Room DB + Firebase sync cut perceived load time by\textbf{~30\%} on low-connectivity networks.}
+        \resumeItemListEnd
+
+    \resumeSubHeadingListEnd
+
+%-----------TECHNICAL SKILLS-----------
+\section{Skills}
+\begin{itemize}[leftmargin=0.15in, label={}]
+
+\small{\item{
+  \vspace{3pt}
+
+\normalsize\textbf{AI-Powered Mobile}
+\small{: AI Chat, Voice Assistant, On-Device Inference (Gemini Nano, ML Kit, TFLite), OCR, Image Generation} \
+
+\normalsize\textbf{Flutter \& Cross-Platform}
+\small{: Flutter, Dart, Material 3, BLoC, Riverpod, GetX, Isolates, Responsive UI, Animations, Localization} \
+
+\normalsize\textbf{Android Native}
+\small{: Kotlin, Java, Jetpack Compose, MVVM, Room DB, Coroutines, WorkManager} \
+
+\normalsize\textbf{Connectivity \& Platform}
+\small{: REST API, WebSocket, MQTT, Firebase, Offline Sync, Push Notifications, Maps, Payments} \
+
+\normalsize\textbf{DevOps \& Deployment}
+\small{: CI/CD, Play Store \& App Store Deployment, iOS Provisioning, Crashlytics, OTA Updates (Shorebird)} \
+
+\normalsize\textbf{AI \& LLM}
+\vspace{-0.5em}
+
+\small
+\begin{itemize}[leftmargin=0.45cm]
+\item \textbf{Frameworks \& Orchestration:} LangChain, LangGraph, Haystack, MCP, Tool Calling, Multi-Agent Systems, Agentic AI, Human-in-the-Loop (HITL), Workflow Automation, Hybrid Architecture.
+
+\item \textbf{RAG \& Search:} Retrieval-Augmented Generation (RAG), Vectorless RAG (PageIndex), Elasticsearch, ChromaDB, Weaviate, Embeddings, Semantic Search, Hybrid Search, Query Transformation, Reranking,  Hybrid Retrieval.
+
+\item \textbf{LLMOps \& Evaluation:} LangSmith, LLM Evaluation, Guardrails, PII Redaction, Observability, Monitoring, Prompt Testing, Cost Optimization, Structured Outputs, Semantic Chunking.
+
+\end{itemize}
+
+}}
+\end{itemize}
+
+
+
+%-----------EDUCATION-----------
+\section{Education}
+  \resumeSubHeadingListStart
+    \vspace{3pt}
+
+    \resumeSubheading
+      {Yashwantrao Chavan Maharashtra Open University}{Maharashtra, India}
+      {Master of Computer Applications (MCA) $-$ CGPA: 7.82}{2022 -- 2024}
+    \resumeSubheading
+      {Punyashlok Ahilyadevi Holkar Solapur University}{Solapur, India}
+      {Bachelor of Computer Applications (BCA) $-$ \textbf{CGPA: 9.86 $|$ University Topper (1st Rank)}}{2019 -- 2022}
+  \resumeSubHeadingListEnd
+
+
+%-------------------------------------------
+\end{document}
